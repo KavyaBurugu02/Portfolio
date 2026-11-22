@@ -12,7 +12,7 @@ export default function About() {
             <div className="mt-6 space-y-4 text-muted leading-relaxed">
               <p>
                 I've spent over six years building enterprise applications and microservices in Java and
-                Spring Boot — starting with a loan servicing platform at Bajaj Finserv, then service and
+                Spring Boot, starting with a loan servicing platform at Bajaj Finserv, then service and
                 order-management systems at Wipro built with React, Angular, and Kafka-driven messaging.
               </p>
               <p>
@@ -22,15 +22,18 @@ export default function About() {
                 reaches an AI response.
               </p>
               <p>
-               What I enjoy most is taking an idea from the initial requirements all the way to a working solution. Whether it’s building APIs, connecting services, working with cloud platforms, or integrating AI into an application, I like understanding how everything fits together and making it work reliably in practice.
-           </p>
+                What I enjoy most is taking an idea from the initial requirements all the way to a working
+                solution. Whether it's building APIs, connecting services, working with cloud platforms, or
+                integrating AI into an application, I like understanding how everything fits together and
+                making it work reliably in practice.
+              </p>
             </div>
           </div>
 
           {/* Quick facts */}
           <div className="space-y-4">
             {[
-              { icon: '🎓', label: 'Education', value: 'M.S. Computer Science — Campbellsville University' },
+              { icon: '🎓', label: 'Education', value: 'M.S. Computer Science, Campbellsville University' },
               { icon: '🏢', label: 'Current role', value: 'Full Stack Java Developer with AI Integration @ Medtronic' },
               { icon: '📍', label: 'Location', value: 'Atlanta, USA' },
               { icon: '⚙️', label: 'Core stack', value: 'Java · Spring Boot · React · Angular · AWS' },

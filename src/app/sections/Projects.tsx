@@ -6,7 +6,7 @@ const projects = [
       'Full-stack hospital management system built on independently deployable Spring Boot microservices with a React frontend, delivering role-specific dashboards for Admin, Doctor, and Receptionist roles.',
     highlights: [
       '6 independently deployable microservices (Auth, Doctor, Patient, Appointment, Notification, Storage)',
-      'Spring AI + OpenAI API integration — context-aware dietary & prescription suggestions cut manual documentation by an estimated 35%',
+      'Spring AI + OpenAI API integration: context-aware dietary & prescription suggestions cut manual documentation by an estimated 35%',
       '42% improvement in average query response time via Hibernate fetch-type tuning, HQL named queries, and composite indexing under JMeter load testing',
       'Async email pipeline (Spring @Async + SendGrid API) improved appointment booking API throughput by 30%',
       'Discharge summary PDFs auto-generated with Thymeleaf + FlyingSaucer, with AI-extracted diagnosis/prescription data injected at render time and stored on AWS S3 via pre-signed URLs',
@@ -19,6 +19,24 @@ const projects = [
     github: 'https://github.com/KavyaBurugu02/Rainbow-Hospitals',
     featured: true,
   },
+  {
+    name: 'Greenway Residents Portal',
+    subtitle: 'Gated Community Maintenance Platform',
+    description:
+      'Full-stack Java web app replacing phone calls and WhatsApp chains with a structured complaint workflow for gated community residents and admins. No frameworks; demonstrates raw Jakarta EE request/response lifecycle.',
+    highlights: [
+      'Role-based session management: residents raise & track complaints, admins own the status pipeline',
+      'Complaint lifecycle: Open to In Progress to Resolved with single-admin-view across all units',
+      'Built on Jakarta Servlets 6.0, JSP, and Hibernate 6.4, no Spring, deliberate dependency wiring',
+      'Server-side form validation with consistent user-facing error messaging',
+      'MVC architecture: JPA entity models, DAO layer, Servlet controllers, JSP views',
+    ],
+    tech: ['Java 17', 'Jakarta Servlets', 'Hibernate 6.4', 'MySQL 8', 'Maven', 'JSP', 'CSS3'],
+    badge: 'Open Source',
+    color: '#818CF8',
+    github: 'https://github.com/KavyaBurugu02/Greenway-Residents-Portal',
+    featured: true,
+  },
 ]
 
 export default function Projects() {
@@ -29,7 +47,7 @@ export default function Projects() {
           <span className="font-mono text-accent text-xs tracking-widest uppercase">Selected work</span>
           <h2 className="mt-3 text-3xl sm:text-4xl font-bold">Projects</h2>
           <p className="mt-3 text-muted max-w-xl">
-            Systems built end-to-end — from architecture decisions to production deployments.
+            Systems built end-to-end, from architecture decisions to production deployments.
           </p>
         </div>
 

@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Kavya Burugu — Full Stack Java Developer',
+  title: 'Kavya Burugu - Full Stack Java Developer',
   description: 'Full Stack Java Developer with 6+ years building enterprise applications, microservices, and AI-powered platforms using Spring Boot, React, Angular, Spring AI, and AWS Bedrock.',
   keywords: ['Full Stack Java Developer', 'Spring Boot', 'React', 'Angular', 'AWS', 'Microservices', 'Spring AI', 'RAG'],
 }

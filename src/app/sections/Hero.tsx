@@ -77,7 +77,7 @@ export default function Hero() {
           className="mt-6 max-w-2xl text-muted leading-relaxed text-base sm:text-lg animate-fade-up"
           style={{ animationDelay: '0.4s', animationFillMode: 'both' }}
         >
-          Full Stack Java Developer with 6+ years building enterprise applications and microservices — from
+          Full Stack Java Developer with 6+ years building enterprise applications and microservices, from
           loan servicing systems to AI-powered platforms using Retrieval-Augmented Generation, Spring AI, and
           AWS Bedrock. M.S. in Computer Science from Campbellsville University.
         </p>
