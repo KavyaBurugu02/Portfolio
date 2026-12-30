@@ -107,7 +107,7 @@ export default function Contact() {
               </div>
               <div>
                 <div className="text-xs text-muted font-mono uppercase tracking-wider">Phone</div>
-                <div className="text-accent text-sm mt-0.5">+1 (943)239-6282</div>
+                <div className="text-accent text-sm mt-0.5">+1(470)561-3105</div>
               </div>
               <svg
                 className="ml-auto text-muted group-hover:text-accent transition-colors"
